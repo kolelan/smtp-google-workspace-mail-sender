@@ -1,0 +1,3 @@
+# Зависимости для SMTP Google Workspace Mail Sender
+# Все необходимые библиотеки входят в стандартную поставку Python
+# (smtplib, email.mime)

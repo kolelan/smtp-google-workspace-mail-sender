@@ -1,0 +1,64 @@
+Received: from postback26a.mail.yandex.net (postback26a.mail.yandex.net [2a02:6b8:c0e:500:1:45:d181:da26])
+	by jpagjiynvsjv23li.vla.yp-c.yandex.net (notsolitesrv/Yandex) with LMTPS id dA5xqOx2tkKS-HChuUhQ5
+	for <mail@yandex.ru>; Mon, 09 Feb 2026 17:54:25 +0300
+Received: from mail-nwsmtp-mxfront-production-main-98.vla.yp-c.yandex.net (mail-nwsmtp-mxfront-production-main-98.vla.yp-c.yandex.net [IPv6:2a02:6b8:c1d:3ea7:0:640:c4f:0])
+	by postback26a.mail.yandex.net (Yandex) with ESMTPS id A851FC0017
+	for <mail@yandex.ru>; Mon, 09 Feb 2026 17:54:25 +0300 (MSK)
+Received: from mail-lf1-x12d.google.com (mail-lf1-x12d.google.com [2a00:1450:4864:20::12d])
+	by mail-nwsmtp-mxfront-production-main-98.vla.yp-c.yandex.net (mxfront/Yandex) with ESMTPS id UqSoKxLAK4Y0-Jod6f1QU;
+	Mon, 09 Feb 2026 17:54:25 +0300
+X-Yandex-Fwd: 1
+Authentication-Results: mail-nwsmtp-mxfront-production-main-98.vla.yp-c.yandex.net; spf=pass (mail-nwsmtp-mxfront-production-main-98.vla.yp-c.yandex.net: domain of oleglogvinov.ru designates 2a00:1450:4864:20::12d as permitted sender, rule=[ip6:2a00:1450:4000::/36]) smtp.mail=mail@oleglogvinov.ru; dkim=pass header.i=@oleglogvinov.ru
+X-Yandex-Spam: 1
+Received: by mail-lf1-x12d.google.com with SMTP id 2adb3069b0e04-59e4993dff5so2258004e87.3
+        for <mail@yandex.ru>; Mon, 09 Feb 2026 06:54:24 -0800 (PST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=oleglogvinov.ru; s=google; t=1770648864; x=1771253664; darn=yandex.ru;
+        h=to:from:subject:content-transfer-encoding:mime-version:date
+         :message-id:from:to:cc:subject:date:message-id:reply-to;
+        bh=jR72FXGTt+OyHokZHfGxJQt2n5PI3gTHPuknemN8BxU=;
+        b=NyHtiCqUPaLPuneTY7D1SB+ck5Ft72nLVVtK047HBYaQE8bJT1GoVsJabcDHfcM0jV
+         rlO56CeEmwiIgDd8Tfa9OQ3Zy2V8+KA7GGYk16+fOyJCrYk+jB8XCUeiK7kaMtlaVmBA
+         bQ/BCBAJXSx+QUJQqHuRRI40NEjK+Y7sqq0wb47sArMG6510HtB/qqngEwJ3SENVAioZ
+         vvAVrsIy8P5rQrt9eAwUHpjG9XCOkpLFJ5usmdIgfmAqGo5/WcYucvhGaPFWrAvLZI/d
+         JvcEbFB4xiNbgAzOzv718wqofvleF9eUKbX+7ia+iaZ/D9B7R+RokPov9/nOqiiiZsC6
+         RcSw==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1770648864; x=1771253664;
+        h=to:from:subject:content-transfer-encoding:mime-version:date
+         :message-id:x-gm-gg:x-gm-message-state:from:to:cc:subject:date
+         :message-id:reply-to;
+        bh=jR72FXGTt+OyHokZHfGxJQt2n5PI3gTHPuknemN8BxU=;
+        b=eELogW7hakeN5E5gTOZyzF+0AnzS65K8GUJ62YSO2zQ0+1DHGjkQAu/2PODQiEP4Pf
+         f117CjK8LrNk11aJ15baAnxO2wXvM/EmW4NkT94FaDjL+fseRHixB6/9+nayBin24sV9
+         FrRAClcfY3oCeEKF6x1lu/1BIY5szK8IcvRd1EVtCkxWTAgd3rkhObP9BgCkHS1iIw0/
+         Fin9a+F9xIB0nHnY4J8iKIWx+n0RrGbtq8RP3TqpN60Gpc/f00jAUIvgAwGuVIUnn6pn
+         fU6gzuKXkDE/JAj7KW444rxcNZRDXmc0SCaVWMUp7QjwhXgiNYCOfdemtbiSsRU+ViRG
+         J8oA==
+X-Gm-Message-State: AOJu0Yzt4YAO5iwbLKuUejwbbRwDMmi42yQ62A2LyFFoSxj6OXxlWTqu
+	Tsn3tiASIGdS2GjkCzdeixWLEZ9ZvD2i7Xm9QWbnsaJVB6IVMSuAdrZSMuBS8nO2chYcyOP9ZyH
+	fx6SSM7Gu68Q=
+X-Gm-Gg: AZuq6aLakBKraSXS5x3WP1mNTBTRVKeyCSyYRSai8yQ32OtT+FNEn6s5Xt0l1oJmEDo
+	i39JczSiDAH7V8L7iMRK2fCzIeLvXR+J0hu2OjxyibGxrjFng1PLz031eiTXsBas6kzQEdLizbp
+	zJbi3hJ6H9O0CerRsgOPnlMdeTFo7a7ZzUU2eH0VzupAjyMwl9dVoyRJYvFWyzf3VCcnSq/aUMF
+	c8EZkX9rNViO/zuCE9dIfr9Yi9ZreUXOBwvmnqD2uxSqoXWbfCeAjpUy0pioIbnfLQpGabxcvL1
+	iUJZca6Z2TEgwjXKVKB7K1HDRtZQayCcuHYK9DyQ12yNaSHxCRY60myVn/nTs1lxLeHnaSno+vg
+	LGX4Ib2J470zStwPPJ4je/EZuSgu3mQ9UnD7BR9XJOnD3Xec2dxBMqj7kN0lwHlkVr0IshNN6Kj
+	qY+I/BhPhhNeUvjKIiuUDcEGU=
+X-Received: by 2002:a05:6512:1296:b0:59e:522:2320 with SMTP id 2adb3069b0e04-59e45167dfcmr3507111e87.46.1770648864447;
+        Mon, 09 Feb 2026 06:54:24 -0800 (PST)
+Received: from [172.21.48.1] ([2a03:d000:4220:6cad:182c:3ebe:1cbe:4616])
+        by smtp.gmail.com with ESMTPSA id 38308e7fff4ca-386b63f2f48sm24767121fa.38.2026.02.09.06.54.23
+        for <mail@yandex.ru>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Mon, 09 Feb 2026 06:54:24 -0800 (PST)
+Message-ID: <6989f520.2e0a0220.2d370b.7a5a@mx.google.com>
+Date: Mon, 09 Feb 2026 06:54:24 -0800 (PST)
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+Subject: =?utf-8?b?0KLQtdGB0YLQvtCy0YvQuSDQt9Cw0LPQvtC70L7QstC+0Lo=?=
+From: mail@oleglogvinov.ru
+To: mail@yandex.ru
+Return-Path: mail@oleglogvinov.ru
+X-Yandex-Forward: 987e2a68507b5e2575e7189db8d5f669
